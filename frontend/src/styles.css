@@ -1,0 +1,157 @@
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: #f5f6fa;
+  color: #2d3436;
+}
+
+.app-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 1rem;
+  color: #636e72;
+}
+
+.input-section label {
+  font-weight: bold;
+}
+
+.input-section textarea {
+  width: 100%;
+  min-height: 100px;
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: 1px solid #dfe6e9;
+  resize: vertical;
+  transition: all 0.2s ease;
+}
+
+.input-section textarea:focus {
+  outline: none;
+  border-color: #0984e3;
+  box-shadow: 0 0 5px rgba(9,132,227,0.3);
+}
+
+.button-section {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin: 1.5rem 0;
+  justify-content: center;
+}
+
+.button-section button {
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  transition: all 0.2s ease;
+}
+
+.polish-btn { background: #0984e3; }
+.polish-btn:hover { background: #0652dd; transform: scale(1.05); }
+.name-btn { background: #00b894; }
+.name-btn:hover { background: #019874; transform: scale(1.05); }
+.tagline-btn { background: #fd79a8; }
+.tagline-btn:hover { background: #e84393; transform: scale(1.05); }
+
+.output-section {
+  margin-top: 2rem;
+}
+
+.output-section h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.output-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.output-card {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  min-width: 250px;
+  max-width: 300px;
+  position: relative;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.output-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+.output-card pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.copy-btn {
+  padding: 0.5rem 1rem;
+  background: #636e72;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+.copy-btn:hover {
+  background: #2d3436;
+}
+
+.spinner-container {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 5px solid #dfe6e9;
+  border-top: 5px solid #0984e3;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .button-section {
+    flex-direction: column;
+  }
+  .output-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
